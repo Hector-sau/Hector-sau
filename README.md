@@ -1,29 +1,31 @@
-# Hector
+# 智能体应用与信息检索
 
-I build AI applications and test how they behave when a user changes a request, a measurement drifts, or a search model meets unfamiliar questions.
-
-我做 AI 应用，也关心它们在条件变化时会怎样：用户临时改了主意，传感器读数发生偏移，或检索模型遇到一批新问题。
-
-### [LivingMind](https://github.com/Hector-sau/Livingmind) · A home agent / 家庭空间 Agent
-
-A resident comes home and asks for a brighter living room. The agent revises its plan and waits for confirmation. In the simulator, only the living-room lamp changes, and its reported brightness can be checked against the request.
-
-住户回家后说：“客厅亮一点，卧室先别动。”Agent 把三项建议收成一项，等住户确认后才执行。演示里只有客厅灯的模拟读数变成 65%，可以逐台核对。
-
-[Watch the demo / 观看演示](https://github.com/Hector-sau/Livingmind/blob/main/docs/media/family-evening.mp4) · [Validation / 查看验证记录](https://github.com/Hector-sau/Livingmind/blob/main/docs/family-validation.md)
-
-### [Kaiwu Lab · 开物研究所](https://github.com/Hector-sau/kaiwu-lab-showcase) · Engineering research / 工程研发
-
-What happens when two fabric edges appear to move together? Kaiwu records how a camera shift fooled the first design, why the engineer added a fixed reference, and which experiment should come next.
-
-相机一偏，两侧布边读数一起移动，布宽校验却依然通过。开物把这个反例和修订方案记在同一份案卷里。在三组合成数值工况中，加入固定机架基准后，最大绝对误差从 9 mm 降到 0.4 mm。现场精度仍待实测。
-
-[Work through the example / 手算这个反例](https://github.com/Hector-sau/kaiwu-lab-showcase#readme)
-
-### [DevSearch](https://github.com/Hector-sau/devsearch) · Technical document search / 技术文档检索
-
-DevSearch retrieves passages with BM25 and compares them with results reranked by MiniLM. An early reranker improved validation scores but fell behind BM25 on 59 new synthetic questions. The evaluation records why that candidate stayed experimental.
-
-DevSearch 帮开发者查找英文技术文档里的段落和代码示例。我用 BM25 做基线，再比较 MiniLM 重排后的结果。一个早期候选在验证集上领先，换成 59 道新的合成问题后却落后于基线。评测报告保留了继续把它作为实验选项的依据。
-
-[Try the CPU example / 运行 CPU 示例](https://github.com/Hector-sau/devsearch/blob/main/docs/REPRODUCIBILITY.md) · [Read the evaluation / 阅读留出评测](https://github.com/Hector-sau/devsearch/blob/main/reports/r5-independent-holdout-2026-10-10.md)
+<table>
+<tr>
+<td width="70%">
+<h3><a href="https://github.com/Hector-sau/Livingmind">LivingMind · 家庭设备助手</a></h3>
+<p>住户说“客厅亮一点，卧室先别动”。我做的助手会修改原方案，等住户确认后才执行，并逐台核对模拟设备的回执。</p>
+<p><b>模拟结果</b>　三项建议收成一项，只有客厅灯调到 65%。<br>
+<a href="https://github.com/Hector-sau/Livingmind/blob/main/docs/media/family-evening.mp4">看住户修改计划</a> · <a href="https://github.com/Hector-sau/Livingmind/blob/main/docs/family-validation.md">查看验证记录</a></p>
+</td>
+<td width="30%" align="center"><a href="https://github.com/Hector-sau/Livingmind/blob/main/docs/media/family-evening.mp4"><img src="https://raw.githubusercontent.com/Hector-sau/Livingmind/main/docs/media/arrival.jpg" alt="家庭设备模拟器中的到家建议和确认按钮" width="290"></a></td>
+</tr>
+<tr>
+<td>
+<h3><a href="https://github.com/Hector-sau/kaiwu-lab-showcase">开物研究所 · 工程研发工作台</a></h3>
+<p>工程师改了设计，怎么知道改动有效？我做了一个本地工作台，把失效条件、方案版本和验证结果记在同一份案卷里，让两版设计重跑同一组输入。</p>
+<p><b>布边检测案例</b>　增加机架固定基准后，三组合成工况的最大误差从 9 毫米降到 0.4 毫米，现场精度待测。<br>
+<a href="https://github.com/Hector-sau/kaiwu-lab-showcase#readme">看改版过程</a> · <a href="https://github.com/Hector-sau/kaiwu-lab-showcase/blob/main/replay-inputs.csv">核对回放数据</a></p>
+</td>
+<td align="center"><a href="https://github.com/Hector-sau/kaiwu-lab-showcase#readme"><img src="https://raw.githubusercontent.com/Hector-sau/kaiwu-lab-showcase/main/assets/workbench.png" alt="开物工程研发工作台和三种建案入口" width="290"></a></td>
+</tr>
+<tr>
+<td>
+<h3><a href="https://github.com/Hector-sau/devsearch">DevSearch · 技术文档搜索引擎</a></h3>
+<p>开发者想找一段能用的代码，搜到的教程却未必切题。我用 BM25 找候选段落，训练 MiniLM 重排结果，让每条结果都能回到原文。</p>
+<p><b>检索评测</b>　在 47 道合成开发题上，首个有用结果的排名指标（useful-MRR@10）从 0.770 提升到 0.861，重排取三次训练的均值。<br>
+<a href="https://github.com/Hector-sau/devsearch/blob/main/docs/REPRODUCIBILITY.md">运行检索示例</a> · <a href="https://github.com/Hector-sau/devsearch/blob/main/reports/final966-replication-2026-10-13.md">查看评测口径</a></p>
+</td>
+<td align="center"><a href="https://github.com/Hector-sau/devsearch/blob/main/reports/final966-replication-2026-10-13.md"><img src="assets/devsearch-evaluation.png" alt="47 道合成开发题上 BM25 与融合重排的前十位有用结果排名对照" width="290"></a></td>
+</tr>
+</table>
