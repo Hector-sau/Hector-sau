@@ -27,10 +27,10 @@
 </tr>
 <tr>
 <td>
-<h3><a href="https://github.com/Hector-sau/Hector-sau/blob/main/assets/olist-portfolio.pdf">Olist｜电商履约分析与 MySQL 实践</a></h3>
-<p>订单明明按时交运，为什么还会晚到？用 MySQL 分析了巴西电商的 99,441 笔订单。6,533 笔晚到订单中，71.70% 已按时交运。作品集从里约州的月度差异追到一笔晚到 23 天的订单，并展示了 SQL 索引对照和故障恢复测试。</p>
-<p><a href="https://github.com/Hector-sau/Hector-sau/blob/main/assets/olist-portfolio.pdf">阅读作品集（PDF，6 页）</a></p>
+<h3><a href="https://github.com/Hector-sau/Hector-sau/blob/main/assets/olist-portfolio.pdf">Olist｜电商履约看板</a></h3>
+<p>我为电商运营设计了一套排查晚到订单的看板，用 MySQL 将 99,441 笔订单按交运和送达状态分类。以 2018 年 3 月的里约州为例，运营人员可以从 298 笔晚到订单中筛出 263 笔按时交运的订单，逐笔查看时间线或导出核查清单。</p>
+<p><a href="https://github.com/Hector-sau/Hector-sau/blob/main/assets/olist-portfolio.pdf">查看作品集（PDF，4 页）</a></p>
 </td>
-<td align="center"><a href="https://github.com/Hector-sau/Hector-sau/blob/main/assets/olist-portfolio.pdf"><img src="https://raw.githubusercontent.com/Hector-sau/Hector-sau/main/assets/olist-preview.png" alt="Olist 电商履约分析作品集封面" width="290"></a></td>
+<td align="center"><a href="https://github.com/Hector-sau/Hector-sau/blob/main/assets/olist-portfolio.pdf"><img src="https://raw.githubusercontent.com/Hector-sau/Hector-sau/main/assets/olist-preview.png" alt="Olist 电商履约看板与月度趋势" width="290"></a></td>
 </tr>
 </table>
