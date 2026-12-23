@@ -25,4 +25,12 @@
 </td>
 <td align="center"><a href="https://github.com/Hector-sau/devsearch"><img src="https://raw.githubusercontent.com/Hector-sau/devsearch/main/reports/evidence/r5-independent-20261010/comparison.jpg" alt="DevSearch 技术文档搜索界面" width="290"></a></td>
 </tr>
+<tr>
+<td>
+<h3><a href="https://github.com/Hector-sau/Hector-sau/blob/main/assets/olist-portfolio.pdf">Olist｜电商履约分析与 MySQL 实践</a></h3>
+<p>订单明明按时交运，为什么还会晚到？用 MySQL 分析了巴西电商的 99,441 笔订单。6,533 笔晚到订单中，71.70% 已按时交运。作品集从里约州的月度差异追到一笔晚到 23 天的订单，并展示了 SQL 索引对照和故障恢复测试。</p>
+<p><a href="https://github.com/Hector-sau/Hector-sau/blob/main/assets/olist-portfolio.pdf">阅读作品集（PDF，6 页）</a></p>
+</td>
+<td align="center"><a href="https://github.com/Hector-sau/Hector-sau/blob/main/assets/olist-portfolio.pdf"><img src="https://raw.githubusercontent.com/Hector-sau/Hector-sau/main/assets/olist-preview.png" alt="Olist 电商履约分析作品集封面" width="290"></a></td>
+</tr>
 </table>
